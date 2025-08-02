@@ -1,10 +1,7 @@
-import { getAllPosts } from "@/queries/blog-data";
 import LatestPost from "./LatestPost";
 import PostCard from "./PostCard";
 
-export default async function PostList() {
-    // get all posts
-    const posts = await getAllPosts();
+export default async function PostList({ posts }) {
     // get latest post
     const latestPost = posts[0].node;
     // get rest of the posts
