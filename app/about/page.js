@@ -11,7 +11,7 @@ export default function AboutPage() {
                 </p>
 
                 <p className="text-base text-gray-600 dark:text-gray-400">
-                    The app uses <code className="bg-gray-100 dark:bg-gray-800 text-sm px-2 py-1 rounded">graphql-request</code> to fetch blog data from a GraphQL API and render posts dynamically. It's not meant for production — purely educational.
+                    The app uses <code className="bg-gray-100 dark:bg-gray-800 text-sm px-2 py-1 rounded">graphql-request</code> to fetch blog data from a GraphQL API and render posts dynamically. It&apos;s not meant for production — purely educational.
                 </p>
 
                 <div className="text-left space-y-3">
