@@ -1,5 +1,5 @@
 import Link from "next/link";
-import Socials from "./socials";
+import Socials from "./Socials";
 
 export default function Header() {
     return (

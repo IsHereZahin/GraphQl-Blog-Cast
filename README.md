@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+<a href="https://graph-ql-blog-cast-isherezahin.vercel.app/" align="center">
+  <img src="./public/preview.png" alt="Blog Cast Preview" />
+</a>
 
-## Getting Started
+<h2 align="center">📝 Blog Cast - A Developer-Focused Learning Blog</h2>
 
-First, run the development server:
+<p align="center">
+  এটি একটি পার্সোনাল ব্লগ অ্যাপ, যেখানে ওয়েব ডেভেলপারদের শেখা, অভিজ্ঞতা ও টেকনিক্যাল বিষয়গুলো সহজভাবে শেয়ার করার সুযোগ আছে। প্রোজেক্টটি Next.js, Tailwind CSS, এবং GraphQL ব্যবহার করে তৈরি করা হয়েছে।
+</p>
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ মূল ফিচারসমূহ
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### ✅ চেকলিস্ট (Implemented Features)
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+* GraphQL API থেকে ডেটা ফেচ করার জন্য `graphql-request` ব্যবহার করা হয়েছে
+* GraphCMS থেকে ব্লগ পোস্ট ও কনটেন্ট ফেচ করা হচ্ছে
+* ব্লগ পোস্টের লিস্ট পেজ এবং ডিটেইলস পেজ যুক্ত করা হয়েছে
+* প্রতিটি পোস্টের জন্য Tags দেখানো হয়েছে এবং প্রতিটি ট্যাগ আলাদা পেজে ফিল্টার হয়
+* Reusable component structure ব্যবহৃত হয়েছে (PostList, Tag, etc.)
+* Tailwind CSS দিয়ে রেসপন্সিভ UI ডিজাইন
+* ডার্ক মোড সাপোর্ট যুক্ত করা হয়েছে
+* About পেজ যুক্ত করা হয়েছে যেখানে প্রোজেক্টের লক্ষ্য ও প্রযুক্তি ব্যাখ্যা আছে
+* GraphQL শেখার জন্য গুরুত্বপূর্ণ লিংক শেয়ার করা হয়েছে
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## 📖 প্রযুক্তিসমূহ
 
-## Learn More
+* ✅ **Next.js 14 (App Router)**
+* 🎨 **Tailwind CSS v4.1**
+* 🔮 **GraphQL (via graphql-request)**
+* 🧩 **GraphCMS (Headless CMS)**
+* 🗂️ **Dynamic Routes & SSR**
 
-To learn more about Next.js, take a look at the following resources:
+## 🧠 শেখার উদ্দেশ্য
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+এই প্রোজেক্টটি শুধুমাত্র **শেখার ও নিজেকে উন্নত করার উদ্দেশ্যে** তৈরি করা হয়েছে। এখানে Next.js এর App Router, GraphQL API, এবং TailwindCSS-এর মতো আধুনিক টুল ব্যবহার করে বাস্তব অভিজ্ঞতা অর্জনের চেষ্টা করা হয়েছে।
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+## 🔗 গুরুত্বপূর্ণ লিংক
 
-## Deploy on Vercel
+* 🌐 GraphQL Official Docs
+* 📘 How to GraphQL
+* 📦 graphql-request NPM
+* ✍️ Hashnode GraphQL Guide
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🙏 কৃতজ্ঞতা
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+* 🧑‍🏫 **Learning inspiration from LWS, GraphCMS Docs & Vercel examples**
+* ⚙️ **Next.js টিম ও Tailwind CSS টিমের প্রতি কৃতজ্ঞতা**
+* 💡 **GraphQL community**
